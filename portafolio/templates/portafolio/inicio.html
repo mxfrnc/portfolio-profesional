@@ -1,0 +1,1484 @@
+
+{% extends 'portafolio/base.html' %}
+{% load static %}
+
+{% block title %}
+Inicio | Mi Portafolio Profesional
+{% endblock %}
+
+{% block content %}
+
+<!-- ================================= -->
+<!-- SECCIÓN INICIO / PRESENTACIÓN -->
+<!-- ================================= -->
+
+
+<!-- ================================= -->
+<!-- PORTADA PROFESIONAL -->
+<!-- ================================= -->
+
+<section id="inicio" class="hero-section py-5">
+
+    <div class="container">
+
+        <div class="row align-items-center g-5">
+
+            <!-- PRESENTACIÓN -->
+
+            <div class="col-lg-7">
+
+                <p class="hero-eyebrow">
+                    PORTAFOLIO PROFESIONAL
+                </p>
+
+                <h1 class="display-4 fw-bold mb-3">
+                    Max Franco Ureta Muñoz
+                </h1>
+
+                <h2 class="h4 fw-semibold mb-4">
+                    Tecnólogo Médico en Imagenología
+                    y Física Médica
+                </h2>
+
+               <p class="hero-subtitle mb-3">
+    Experiencia en radiología digital, convencional y procedimientos
+    con arco en C, con formación especializada en Resonancia
+    Magnética y desarrollo de competencias en ecografía.
+                </p>
+
+                 <p class="hero-description mb-4">
+    Mi trayectoria profesional comprende distintas áreas
+    del diagnóstico por imágenes, incluyendo radiología
+    digital y convencional, además de procedimientos
+    fluoroscópicos con arco en C. Cuento con formación
+    de especialización en Resonancia Magnética y formación
+    práctica en ecografía. Complemento este perfil con
+    conocimientos en programación y desarrollo de
+    aplicaciones mediante Python y Django.
+                 </p>
+
+                </p>
+
+                <div class="d-flex flex-wrap gap-3">
+
+                    <a href="#proyectos"
+                       class="btn btn-primary px-4 py-3">
+                        Explorar proyectos
+                    </a>
+
+                    <a href="#contacto"
+                       class="btn btn-outline-dark px-4 py-3">
+                        Contactarme
+                    </a>
+                    <a href="/media/documentos/cv_max_ureta.pdf"
+   class="btn btn-outline-dark"
+   download>
+    <i class="bi bi-download me-2"></i>
+    Descargar CV
+</a>
+
+                </div>
+
+            </div>
+
+
+            <!-- ESPACIO PARA FOTOGRAFÍA -->
+
+            <div class="col-lg-5">
+
+                <div class="hero-photo-placeholder">
+    <img
+        src="{% static 'portafolio/img/foto_profesional.png' %}"
+        alt="Fotografía profesional de presentación"
+        class="hero-photo"
+    >
+</div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+
+<!-- ================================= -->
+<!-- SECCIÓN SOBRE MÍ -->
+<!-- ================================= -->
+
+<section id="sobre-mi" class="py-5">
+
+    <div class="container">
+
+        <!-- Encabezado -->
+
+        <div class="mb-5">
+
+            <p class="hero-eyebrow">PERFIL PROFESIONAL</p>
+
+            <h2 class="display-5 fw-bold">
+                Sobre mí
+            </h2>
+
+            <p class="text-secondary">
+                Formación clínica, conocimiento científico
+                y desarrollo tecnológico.
+            </p>
+
+        </div>
+
+        <div class="row g-5 align-items-start">
+
+            <!-- Presentación -->
+
+            <div class="col-lg-7">
+
+                <h3 class="h4 fw-bold mb-4">
+                    Una perspectiva interdisciplinaria
+                </h3>
+
+                <p class="lh-lg">
+                    Soy Tecnólogo Médico en Imagenología y Física Médica, titulado de la Universidad Andrés Bello, con experiencia asistencial en distintas áreas del diagnóstico por imágenes. Mi trayectoria comprende el desempeño en radiología digital y convencional, estudios portátiles y procedimientos fluoroscópicos con arco en C, participando en contextos clínicos y hospitalarios de diversa complejidad.
+                </p>
+
+                <p class="lh-lg">
+                    Esta experiencia me ha permitido desarrollar competencias en adquisición de imágenes, posicionamiento radiológico, manejo de equipamiento y aplicación de criterios de calidad técnica y protección radiológica, manteniendo como prioridad la seguridad del paciente y la calidad de la atención.
+                </p>   
+
+                <p class="lh-lg">
+                    He complementado mi formación con estudios especializados en Resonancia Magnética y formación práctica en ecografía, áreas en las que busco continuar profundizando mis conocimientos y ampliar mi desarrollo profesional.
+                </p>  
+
+                 <h3 class="h4 fw-bold mb-4">
+                    Una mirada hacia el futuro: ciencia, tecnología e innovación
+                </h3>
+
+                 <p class="lh-lg">
+                   Me interesa mantener una actualización constante frente a los avances de las ciencias de la salud y las nuevas tecnologías. Considero que la inteligencia artificial y las herramientas digitales están transformando la práctica sanitaria, abriendo nuevas oportunidades para el conocimiento, la investigación y el desarrollo profesional.
+                </p>  
+
+                <p class="lh-lg">
+                    Mi propósito es seguir aprendiendo y explorar cómo integrar estos avances al ámbito de la salud, aportando una mirada crítica, interdisciplinaria y orientada a la innovación.
+                </p>  
+
+
+            </div>
+
+
+            <!-- Formación destacada -->
+
+            <div class="col-lg-5">
+
+                <div class="p-4 rounded-4 border shadow-sm">
+<h3 class="h5 fw-bold mb-4">
+    Formación académica
+</h3>
+
+<!-- Ecografía -->
+<div class="mb-4">
+
+    <span class="badge text-bg-light mb-2">
+        2026
+    </span>
+
+    <h4 class="h6 fw-bold">
+        Formación práctica en Ecografía
+    </h4>
+
+    <p class="text-secondary small mb-0">
+        Learnix · Curso de 16 horas con práctica aprobada
+    </p>
+
+</div>
+
+<hr>
+
+<!-- Resonancia Magnética -->
+<div class="mb-4">
+
+    <span class="badge text-bg-light mb-2">
+        2025
+    </span>
+
+    <h4 class="h6 fw-bold">
+        Diplomado en Resonancia Magnética
+    </h4>
+
+    <p class="text-secondary small mb-0">
+        Universidad Mayor
+    </p>
+
+</div>
+
+<hr>
+
+<!-- Coaching y PNL -->
+<div class="mb-4">
+
+    <span class="badge text-bg-light mb-2">
+        2023
+    </span>
+
+    <h4 class="h6 fw-bold">
+        Diplomado en Coaching y PNL
+    </h4>
+
+    <p class="text-secondary small mb-0">
+        Universidad Andrés Bello
+    </p>
+
+</div>
+
+<hr>
+
+<!-- Título profesional -->
+<div>
+
+    <span class="badge text-bg-light mb-2">
+        2021
+    </span>
+
+    <h4 class="h6 fw-bold">
+        Tecnólogo Médico en Imagenología y Física Médica
+    </h4>
+
+    <p class="text-secondary small mb-0">
+        Universidad Andrés Bello
+    </p>
+
+</div>
+        <div class="mt-5 p-4 rounded-4"
+             style="background-color: var(--color-primary-light);">
+
+            <h3 class="h5 fw-bold mb-3">
+                Orientación profesional
+            </h3>
+
+            <p class="mb-0 lh-lg">
+                Mi objetivo es continuar desarrollándome en el
+                ámbito de la salud y la tecnología, fortaleciendo
+                mis competencias en diagnóstico por imágenes
+                y programación para participar en proyectos
+                interdisciplinarios e iniciativas de innovación.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+
+<!-- ================================= -->
+<!-- SECCIÓN DE COMPETENCIAS -->
+<!-- ================================= -->
+
+
+
+<section id="competencias" class="py-5">
+
+    <div class="container">
+
+        <!-- Encabezado -->
+        <div class="mb-5">
+            <p class="hero-eyebrow">ÁREAS DE DESEMPEÑO</p>
+
+            <h2 class="display-5 fw-bold">
+                Competencias profesionales
+            </h2>
+
+            <p class="text-secondary">
+                Experiencia asistencial, formación especializada
+                y desarrollo de competencias en diagnóstico por imágenes.
+            </p>
+        </div>
+
+
+        <!-- Ecografía: área destacada -->
+        <div class="p-4 p-lg-5 rounded-4 mb-4"
+             style="background-color: var(--color-primary-light);
+                    border: 1px solid rgba(15, 118, 110, 0.25);">
+
+            <div class="row align-items-center g-4">
+
+                <div class="col-lg-8">
+
+                    <span class="badge mb-3"
+                          style="background-color: var(--color-primary);
+                                 color: white;">
+                        FORMACIÓN Y PRÁCTICA
+                    </span>
+
+                    <h3 class="display-6 fw-bold mb-3">
+                        Ecografía
+                    </h3>
+
+                    <p class="lh-lg mb-4">
+                        Formación práctica en exploración ecográfica,
+                        adquisición de imágenes y reconocimiento
+                        de estructuras anatómicas mediante protocolos
+                        de evaluación.
+                    </p>
+
+                    <div class="row g-3">
+
+                        <div class="col-md-6">
+                            <p class="fw-semibold mb-1">
+                                Exploración abdominal
+                            </p>
+                            <p class="text-secondary small mb-0">
+                                Evaluación ecográfica de órganos
+                                abdominales y reconocimiento
+                                de referencias anatómicas.
+                            </p>
+                        </div>
+
+                        <div class="col-md-6">
+                            <p class="fw-semibold mb-1">
+                                Ecografía cervical
+                            </p>
+                            <p class="text-secondary small mb-0">
+                                Exploración tiroidea, cadenas
+                                ganglionares y estructuras cervicales.
+                            </p>
+                        </div>
+
+                        <div class="col-md-6">
+                            <p class="fw-semibold mb-1">
+                                Ecografía musculoesquelética
+                            </p>
+                            <p class="text-secondary small mb-0">
+                                Reconocimiento de estructuras
+                                musculares, tendinosas y articulares.
+                            </p>
+                        </div>
+
+                        <div class="col-md-6">
+                            <p class="fw-semibold mb-1">
+                                Pared abdominal
+                            </p>
+                            <p class="text-secondary small mb-0">
+                                Exploración ecográfica de tejidos
+                                y estructuras de la pared abdominal.
+                            </p>
+                        </div>
+
+                    </div>
+
+                    <hr class="my-4">
+
+                    <p class="small mb-0">
+                        <strong>Competencias complementarias:</strong>
+                        fundamentos de Doppler y aproximación
+                        a la evaluación vascular, incluyendo
+                        territorio carotídeo.
+                    </p>
+
+                </div>
+
+                <div class="col-lg-4 text-center">
+
+                    <div class="p-3 rounded-4 bg-white shadow-sm">
+
+                        <h4 class="h5 fw-bold mb-2">
+                            Enfoque profesional
+                        </h4>
+
+                        <p class="text-secondary small mb-0">
+                            Desarrollo y fortalecimiento de competencias
+                            en ecografía diagnóstica.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- Otras áreas de Imagenología -->
+        <div class="row g-4">
+
+            <!-- Radiología -->
+            <div class="col-lg-6">
+
+                <div class="p-4 rounded-4 border bg-white h-100">
+
+                    <span class="badge text-bg-light mb-3">
+                        EXPERIENCIA ASISTENCIAL
+                    </span>
+
+                    <h3 class="h4 fw-bold mb-3">
+                        Radiología digital, convencional y arco en C
+                    </h3>
+
+                    <p class="text-secondary lh-lg">
+                        Experiencia asistencial en adquisición de imágenes
+                        radiográficas y procedimientos fluoroscópicos
+                        en entornos ambulatorios, hospitalarios y quirúrgicos.
+                    </p>
+
+                    <ul class="lh-lg mb-0">
+                        <li>Adquisición de imágenes en equipos digitales, convencionales y portátiles.</li>
+                        <li>Posicionamiento radiológico y selección de proyecciones según las necesidades del estudio.</li>
+                        <li>Operación de arco en C y adquisición de imágenes fluoroscópicas durante procedimientos clínicos y quirúrgicos.</li>
+                        <li>Evaluación de calidad técnica: posicionamiento, centrado, colimación y exposición.</li>
+                        <li>Aplicación de medidas de protección radiológica, seguridad del paciente y prevención de IAAS.</li>
+                    </ul>
+
+                </div>
+
+            </div>
+
+
+            <!-- Resonancia Magnética -->
+            <div class="col-lg-6">
+
+                <div class="p-4 rounded-4 border bg-white h-100">
+
+                    <span class="badge text-bg-light mb-3">
+                        FORMACIÓN DE ESPECIALIZACIÓN
+                    </span>
+
+                    <h3 class="h4 fw-bold mb-3">
+                        Resonancia Magnética
+                    </h3>
+
+                    <p class="text-secondary lh-lg">
+                        Diplomado en Resonancia Magnética,
+                        Universidad Mayor (2025), orientado
+                        al fortalecimiento de conocimientos
+                        en esta modalidad de diagnóstico por imágenes.
+                    </p>
+
+                    <ul class="lh-lg mb-0">
+                        <li>Fundamentos físicos y principios de formación de imágenes.</li>
+                        <li>Secuencias de adquisición y parámetros de imagen.</li>
+                        <li>Protocolos de exploración y optimización de estudios.</li>
+                        <li>Seguridad del paciente y prevención de riesgos en RM.</li>
+                    </ul>
+
+                </div>
+
+            </div>
+
+
+            <!-- Competencias complementarias -->
+            <div class="col-12">
+
+                <div class="p-4 rounded-4 border bg-white">
+
+                    <h3 class="h4 fw-bold mb-3">
+                        Competencias complementarias
+                    </h3>
+
+                    <div class="row g-4">
+
+                        <div class="col-md-4">
+                            <p class="fw-semibold mb-1">
+                                Tomografía Computarizada
+                            </p>
+                            <p class="text-secondary small mb-0">
+                                Conocimientos teóricos y aproximación
+                                práctica al funcionamiento de equipos
+                                de TC y sus principios de adquisición
+                                de imágenes.
+                            </p>
+                        </div>
+
+                        <div class="col-md-4">
+                            <p class="fw-semibold mb-1">
+                                Sistemas de información
+                            </p>
+                            <p class="text-secondary small mb-0">
+                                Manejo de SAP, Purview, Xeroview
+                                y SerQ en entornos clínicos.
+                            </p>
+                        </div>
+
+                        <div class="col-md-4">
+                            <p class="fw-semibold mb-1">
+                                Seguridad y calidad
+                            </p>
+                            <p class="text-secondary small mb-0">
+                                Protección radiológica, control de calidad
+                                de imágenes, seguridad del paciente
+                                y buenas prácticas clínicas.
+                            </p>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+
+<!-- ================================= -->
+<!-- SECCIÓN DE EXPERIENCIA PROFESIONAL -->
+<!-- ================================= -->
+
+<section id="experiencia" class="py-5">
+
+    <div class="container">
+
+        <!-- Encabezado -->
+
+        <div class="mb-5">
+
+            <p class="hero-eyebrow">TRAYECTORIA LABORAL</p>
+
+            <h2 class="display-5 fw-bold">
+                Experiencia profesional
+            </h2>
+
+            <p class="text-secondary">
+                Experiencia asistencial en instituciones de salud,
+                con desempeño en distintas áreas de diagnóstico
+                por imágenes y procedimientos clínicos.
+            </p>
+
+        
+        </div>
+
+       
+<!-- Experiencia ACHS APS -->
+
+<div class="p-4 p-lg-5 rounded-4 border mb-4">
+
+    <!-- Encabezado -->
+    <div class="d-flex flex-wrap justify-content-between
+                align-items-start gap-3 mb-4">
+
+        <div>
+            <span class="hero-eyebrow">
+                EXPERIENCIA ASISTENCIAL
+            </span>
+
+            <h3 class="h2 fw-bold mb-1">
+                ACHS APS
+            </h3>
+
+            <p class="text-secondary mb-0">
+                Tecnólogo Médico · Unidad de Imagenología
+            </p>
+        </div>
+
+        <span class="badge text-bg-light">
+            Octubre 2022 – Junio 2024
+        </span>
+
+    </div>
+
+    <!-- Descripción -->
+    <p class="text-secondary lh-lg mb-4">
+        Desempeño autónomo en radiología ambulatoria y de urgencia,
+        integrando adquisición de imágenes, procesamiento radiográfico
+        y control de calidad técnica.
+    </p>
+
+    <!-- Áreas de experiencia -->
+    <div class="row g-3">
+
+        <div class="col-md-4">
+            <div class="h-100 p-3 rounded-3"
+                 style="background-color: var(--color-surface);">
+
+                <i class="bi bi-camera-fill fs-3"
+                   style="color: var(--color-primary);"></i>
+
+                <h4 class="h6 fw-bold mt-3">
+                    Radiología digital y convencional
+                </h4>
+
+                <p class="small text-secondary mb-0">
+                    Manejo de equipos Philips y procesamiento
+                    de películas radiográficas mediante
+                    reveladora AGFA en cuarto oscuro.
+                </p>
+
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="h-100 p-3 rounded-3"
+                 style="background-color: var(--color-surface);">
+
+                <i class="bi bi-image fs-3"
+                   style="color: var(--color-primary);"></i>
+
+                <h4 class="h6 fw-bold mt-3">
+                    Calidad de imagen
+                </h4>
+
+                <p class="small text-secondary mb-0">
+                    Control de posicionamiento, centrado,
+                    colimación, exposición y resolución
+                    espacial y de contraste.
+                </p>
+
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="h-100 p-3 rounded-3"
+                 style="background-color: var(--color-surface);">
+
+                <i class="bi bi-person-check fs-3"
+                   style="color: var(--color-primary);"></i>
+
+                <h4 class="h6 fw-bold mt-3">
+                    Atención radiológica
+                </h4>
+
+                <p class="small text-secondary mb-0">
+                    Estudios osteoarticulares, controles
+                    de fracturas, radiografías de tórax
+                    y atención de pacientes con movilidad reducida.
+                </p>
+
+            </div>
+        </div>
+
+    </div>
+
+    <!-- Equipamiento -->
+    <div class="mt-4 pt-3 border-top">
+        <p class="small text-secondary mb-0">
+            <strong>Equipamiento:</strong>
+            radiología digital Philips, equipos convencionales
+            y reveladora AGFA.
+        </p>
+    </div>
+
+</div>
+
+
+        <!-- HUAP y Hospital San Borja Arriarán -->
+
+<div class="p-4 p-lg-5 rounded-4 border mb-4">
+
+    <div class="d-flex flex-wrap justify-content-between
+                align-items-center gap-2 mb-3">
+
+        <div>
+            <span class="badge mb-2"
+                  style="background-color: var(--color-primary-light);
+                         color: var(--color-primary);">
+                EXPERIENCIA HOSPITALARIA
+            </span>
+
+            <h3 class="h3 fw-bold mb-1">
+                Hospital de Urgencia Asistencia Pública (HUAP)
+                y Hospital San Borja Arriarán
+            </h3>
+
+            <p class="text-secondary mb-0">
+                Tecnólogo Médico · Unidad de Imagenología
+            </p>
+        </div>
+
+        <span class="badge text-bg-light">
+            Marzo – Junio 2022
+        </span>
+
+    </div>
+
+            
+<p class="text-secondary lh-lg mb-4">
+    Desempeño en radiología digital, adquisición de imágenes
+    radiográficas y operación autónoma de equipos de arco en C
+    durante procedimientos quirúrgicos y clínicos.
+</p>
+
+<div class="row g-3">
+
+    <div class="col-md-4">
+
+        <div class="h-100 p-3 rounded-3"
+             style="background-color: var(--color-surface);">
+
+            <i class="bi bi-camera fs-3 mb-3 d-inline-block"
+               style="color: var(--color-primary);"></i>
+
+            <h4 class="h6 fw-bold mb-2">
+                Radiología digital y portátil
+            </h4>
+
+            <p class="small text-secondary mb-0">
+                Adquisición de imágenes con equipos Siemens y
+                operación de equipos portátiles Philips en pacientes
+                hospitalizados. Estudios de tórax en adultos,
+                tórax y abdomen pediátrico, y controles abdominales
+                para posicionamiento de sondas.
+            </p>
+
+        </div>
+
+    </div>
+
+    <div class="col-md-4">
+
+        <div class="h-100 p-3 rounded-3"
+             style="background-color: var(--color-surface);">
+
+            <i class="bi bi-activity fs-3 mb-3 d-inline-block"
+               style="color: var(--color-primary);"></i>
+
+            <h4 class="h6 fw-bold mb-2">
+                Arco en C y traumatología
+            </h4>
+
+            <p class="small text-secondary mb-0">
+                Operación autónoma de arco en C Philips y adquisición
+                de imágenes fluoroscópicas durante procedimientos
+                traumatológicos de extremidades, articulaciones,
+                pelvis y columna.
+            </p>
+
+        </div>
+
+    </div>
+
+    <div class="col-md-4">
+
+        <div class="h-100 p-3 rounded-3"
+             style="background-color: var(--color-surface);">
+
+            <i class="bi bi-hospital fs-3 mb-3 d-inline-block"
+               style="color: var(--color-primary);"></i>
+
+            <h4 class="h6 fw-bold mb-2">
+                Procedimientos especiales
+            </h4>
+
+            <p class="small text-secondary mb-0">
+                Adquisición de imágenes durante ERCP,
+                colangiografía intraoperatoria (CIO),
+                nefrolitotomías y colocación de marcapasos.
+                Coordinación con equipos médicos y
+                multidisciplinarios durante los procedimientos.
+            </p>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+            <hr class="my-4">
+
+            <p class="small text-secondary mb-0">
+                <strong>Equipamiento:</strong>
+                radiología digital Siemens, equipos portátiles Philips
+                y arco en C Philips.
+            </p>
+
+        </div>
+
+    
+        <!-- Hospital El Pino -->
+
+        <div class="p-4 p-lg-5 rounded-4 border mb-4">
+
+            <div class="d-flex flex-wrap justify-content-between
+                        align-items-center gap-2 mb-3">
+
+                <div>
+                    <span class="badge mb-2"
+                          style="background-color: var(--color-primary-light);
+                                 color: var(--color-primary);">
+                        EXPERIENCIA HOSPITALARIA
+                    </span>
+
+                    <h3 class="h3 fw-bold mb-1">
+                        Hospital El Pino
+                    </h3>
+
+                    <p class="text-secondary mb-0">
+                        Tecnólogo Médico · Pabellón Central
+                    </p>
+                </div>
+
+                <span class="badge text-bg-light">
+                    Noviembre 2021 – Febrero 2022
+                </span>
+
+            </div>
+
+            
+<p class="text-secondary lh-lg mb-4">
+    Desempeño en pabellón central, con responsabilidad
+    en la operación de equipos de arco en C y apoyo
+    a procedimientos clínicos y quirúrgicos.
+</p>
+
+<div class="row g-3">
+
+    <div class="col-md-6">
+
+        <div class="h-100 p-3 rounded-3"
+             style="background-color: var(--color-surface);">
+
+            <i class="bi bi-activity fs-3 mb-3 d-inline-block"
+               style="color: var(--color-primary);"></i>
+
+            <h4 class="h6 fw-bold mb-2">
+                Operación de arco en C
+            </h4>
+
+            <p class="small text-secondary mb-0">
+                Operación de arco en C Philips durante
+                procedimientos de pabellón. Aplicación de medidas
+                de protección radiológica, cuidado físico y
+                conservación del equipo, limpieza, identificación
+                y reporte de fallas.
+            </p>
+
+        </div>
+
+    </div>
+
+    <div class="col-md-6">
+
+        <div class="h-100 p-3 rounded-3"
+             style="background-color: var(--color-surface);">
+
+            <i class="bi bi-shield-check fs-3 mb-3 d-inline-block"
+               style="color: var(--color-primary);"></i>
+
+            <h4 class="h6 fw-bold mb-2">
+                Protección radiológica
+            </h4>
+
+            <p class="small text-secondary mb-0">
+                Adquisición de imágenes mediante equipo de
+                radiología digital Carestream para inspección
+                de elementos de protección. Identificación de
+                defectos en delantales plomados y protectores
+                tiroideos. Comunicación de elementos no aptos
+                para uso y recomendación de su retiro a la
+                enfermera encargada del pabellón.
+            </p>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+            <hr class="my-4">
+
+            <p class="small text-secondary mb-0">
+                <strong>Equipamiento:</strong>
+                arco en C Philips y equipo de radiología digital Carestream.
+            </p>
+
+        </div>
+
+    </div>
+    
+
+
+</section>
+
+
+
+<!-- ================================= -->
+<!-- SECCIÓN DE PROYECTOS -->
+<!-- ================================= -->
+
+<section id="proyectos" class="py-5">
+
+    <div class="container">
+
+        <!-- Encabezado -->
+
+        <div class="mb-5">
+
+            <p class="hero-eyebrow">
+                INVESTIGACIÓN, FORMACIÓN Y DESARROLLO
+            </p>
+
+            <h2 class="display-5 fw-bold">
+                Proyectos y trabajos académicos
+            </h2>
+
+            <p class="text-secondary">
+                Una selección de trabajos de investigación,
+                formación especializada y proyectos tecnológicos
+                desarrollados durante mi trayectoria profesional.
+            </p>
+
+        </div>
+
+<!-- 01. Ecografía -->
+
+        <div class="mb-5">
+
+            <div class="mb-4">
+
+                <span class="badge text-bg-light mb-2">
+                    01 · FORMACIÓN PRÁCTICA
+                </span>
+
+                <h3 class="h3 fw-bold">
+                    Ecografía
+                </h3>
+
+            </div>
+
+            <div class="p-4 rounded-4"
+                 style="background-color: var(--color-primary-light);
+                        border: 1px solid rgba(15, 118, 110, 0.2);">
+
+                <div class="row align-items-center g-3">
+
+                    <div class="col-lg-8">
+
+                        <h4 class="h4 fw-bold mb-3">
+                            Material audiovisual de formación
+                        </h4>
+
+                        <p class="text-secondary lh-lg mb-3">
+                            Recursos audiovisuales desarrollados
+                            durante la formación práctica en
+                            ecografía, orientados a documentar
+                            contenidos de aprendizaje y exploración
+                            ecográfica.
+                        </p>
+
+                        <p class="small mb-0">
+                            <strong>Contenidos:</strong>
+                            Exploración abdominal · Cervical ·
+                            Musculoesquelética · Pared abdominal.
+                        </p>
+
+                    </div>
+
+                    <div class="col-lg-4">
+
+                        <div class="p-3 rounded-4 bg-white text-center">
+
+                            <i class="bi bi-camera-video"
+                               style="font-size: 2rem;
+                                      color: var(--color-primary);">
+                            </i>
+
+                            <p class="fw-semibold mt-2 mb-1">
+                                Videos del curso
+                            </p>
+
+                            <p class="small text-secondary mb-0">
+                                En preparación para publicación
+                                en YouTube.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            
+
+        </div>
+        
+
+        
+
+
+        <!-- 02. Resonancia Magnética e innovación -->
+
+        <div class="mb-5">
+
+            <div class="mb-4">
+
+                <span class="badge text-bg-light mb-2">
+                    02 · FORMACIÓN DE ESPECIALIZACIÓN
+                </span>
+
+                <h3 class="h3 fw-bold">
+                    Resonancia Magnética e innovación
+                </h3>
+
+            </div>
+
+            <div class="row g-4">
+
+                <!-- Informe final -->
+
+                <div class="col-lg-7">
+
+                    <div class="h-100 p-4 rounded-4 border">
+
+                        <p class="small text-secondary mb-2">
+                            INFORME FINAL · DIPLOMADO 2025
+                        </p>
+
+                        <h4 class="h4 fw-bold mb-3">
+                            Burnout en radiología y el aporte
+                            de la inteligencia artificial
+                        </h4>
+
+                        <p class="text-secondary lh-lg">
+                            Trabajo académico que aborda el burnout
+                            en profesionales del área de radiología
+                            y analiza la literatura relacionada con
+                            la incorporación de inteligencia
+                            artificial en el entorno de diagnóstico
+                            por imágenes.
+                        </p>
+
+                        <p class="small mb-2">
+                            <strong>Institución:</strong>
+                            Universidad Mayor
+                        </p>
+
+                        <p class="small mb-2">
+                            <strong>Áreas:</strong>
+                            Resonancia Magnética · Salud ocupacional
+                            · Inteligencia artificial.
+                        </p>
+
+                        <p class="small mb-0">
+                            <strong>Temas:</strong>
+                            Burnout · Bienestar profesional ·
+                            Inteligencia artificial en radiología.
+                        </p>
+
+                        <div class="mt-4">
+    <a href="/media/documentos/burnout_ia.pdf"
+       target="_blank"
+       class="badge text-bg-light text-decoration-none">
+        <i class="bi bi-file-earmark-pdf me-1"></i>
+        Ver documento PDF
+    </a>
+</div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Material audiovisual -->
+
+                <div class="col-lg-5">
+
+                    <div class="h-100 p-4 rounded-4"
+                         style="background-color: var(--color-surface);
+                                border: 1px solid var(--color-border);">
+
+                        <span class="badge text-bg-light mb-3">
+                            MATERIAL AUDIOVISUAL
+                        </span>
+
+                        <h4 class="h5 fw-bold mb-3">
+                            Grabaciones de clases
+                        </h4>
+
+                        <p class="text-secondary small lh-lg">
+                            Material audiovisual correspondiente
+                            a clases del Diplomado en Resonancia
+                            Magnética.
+                        </p>
+
+                        <div class="p-3 rounded-3 bg-white">
+
+                            <div class="d-flex align-items-center gap-3">
+
+                                <div>
+                                    <i class="bi bi-play-circle"
+                                       style="font-size: 2rem;
+                                              color: var(--color-primary);">
+                                    </i>
+                                </div>
+
+                                <div>
+
+                                    <p class="fw-semibold mb-1">
+                                        Videos del diplomado
+                                    </p>
+
+                                    <p class="small text-secondary mb-0">
+                                        Publicación pendiente en YouTube.
+                                    </p>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- 03. Coaching y desarrollo profesional -->
+
+        <div class="mb-5">
+
+            <div class="mb-4">
+
+                <span class="badge text-bg-light mb-2">
+                    03 · DESARROLLO PROFESIONAL
+                </span>
+
+                <h3 class="h3 fw-bold">
+                    Coaching y comunicación en salud
+                </h3>
+
+            </div>
+
+            <div class="p-4 rounded-4 border">
+
+                <p class="small text-secondary mb-2">
+                    TESINA DE DIPLOMADO · 2023
+                </p>
+
+                <h4 class="h4 fw-bold mb-3">
+                    Antecedentes de Coaching y PNL aplicada
+                    en la retroalimentación a profesionales
+                    en servicios de salud
+                </h4>
+
+                <p class="text-secondary lh-lg">
+                    Trabajo académico orientado al estudio de los
+                    antecedentes del Coaching y la Programación
+                    Neurolingüística, y su aplicación en los procesos
+                    de retroalimentación a profesionales que se
+                    desempeñan en servicios de salud.
+                </p>
+
+                <hr>
+
+                <div class="row g-3">
+
+                    <div class="col-md-6">
+
+                        <p class="small mb-1">
+                            <strong>Formación:</strong>
+                        </p>
+
+                        <p class="small text-secondary mb-0">
+                            Diplomado en Coaching y PNL
+                        </p>
+
+                    </div>
+
+                    <div class="col-md-6">
+
+                        <p class="small mb-1">
+                            <strong>Institución:</strong>
+                        </p>
+
+                        <p class="small text-secondary mb-0">
+                            Universidad Andrés Bello
+                        </p>
+
+                    </div>
+
+                </div>
+
+                <div class="mt-4">
+    <a href="/media/documentos/tesina_coaching.pdf"
+       target="_blank"
+       class="badge text-bg-light text-decoration-none">
+        <i class="bi bi-file-earmark-pdf me-1"></i>
+        Ver documento PDF
+    </a>
+</div>
+
+            </div>
+
+        </div>
+       
+
+        <!-- 04. Investigación en Imagenología -->
+
+        <div class="mb-5">
+
+            <div class="mb-4">
+
+                <span class="badge text-bg-light mb-2">
+                    04 · INVESTIGACIÓN ACADÉMICA 
+                </span>
+
+                <h3 class="h3 fw-bold">
+                    Investigación en Imagenología
+                </h3>
+
+            </div>
+
+            <div class="row g-4">
+
+                <div class="col-lg-8">
+
+                    <div class="h-100 p-4 rounded-4 border">
+
+                        <p class="small text-secondary mb-2">
+                            TESIS DE PREGRADO · 2020
+                        </p>
+
+                        <h4 class="h4 fw-bold mb-3">
+                            Estudio sistemático en resolución y
+                            valorización de miopatías congénitas
+                            por resonancia magnética
+                        </h4>
+
+                        <p class="text-secondary lh-lg">
+                            Trabajo de investigación enfocado en
+                            el estudio de las miopatías congénitas
+                            mediante resonancia magnética, con
+                            revisión de técnicas de adquisición y
+                            evaluación del aporte de la técnica Dixon
+                            en comparación con otras herramientas
+                            de estudio.
+                        </p>
+
+                        <hr>
+
+                        <p class="small mb-2">
+                            <strong>Institución:</strong>
+                            Universidad Andrés Bello
+                        </p>
+
+                        <p class="small mb-2">
+                            <strong>Área:</strong>
+                            Resonancia Magnética e investigación
+                            en diagnóstico por imágenes.
+                        </p>
+
+                        <p class="small mb-0">
+                            <strong>Temas:</strong>
+                            Miopatías congénitas · Técnica Dixon ·
+                            STIR · Evaluación muscular.
+                        </p>
+
+                        <div class="mt-4">
+    <a href="/media/documentos/tesis_resonancia.pdf"
+       target="_blank"
+       class="badge text-bg-light text-decoration-none">
+        <i class="bi bi-file-earmark-pdf me-1"></i>
+        Ver documento PDF
+    </a>
+</div>
+
+                    </div>
+
+                </div>
+
+                <div class="col-lg-4">
+
+                    <div class="h-100 p-4 rounded-4"
+                         style="background-color: var(--color-primary-light);">
+
+                        <h4 class="h5 fw-bold mb-3">
+                            Competencias desarrolladas
+                        </h4>
+
+                        <ul class="small lh-lg mb-0">
+                            <li>Investigación bibliográfica.</li>
+                            <li>Análisis de evidencia científica.</li>
+                            <li>Fundamentos de resonancia magnética.</li>
+                            <li>Análisis de secuencias de imagen.</li>
+                            <li>Evaluación de técnicas de adquisición.</li>
+                        </ul>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    
+
+    
+
+</section>
+
+
+<!-- ================================= -->
+<!-- SECCIÓN DE CONTACTO -->
+<!-- ================================= -->
+
+<section id="contacto" class="py-5">
+
+    <div class="container">
+
+        <div class="mb-5">
+
+            <p class="hero-eyebrow">
+                CONECTEMOS
+            </p>
+
+            <h2 class="display-5 fw-bold">
+                Contáctame 
+            </h2>
+
+            <p class="text-secondary">
+                Disponible para oportunidades laborales,
+                proyectos profesionales y colaboraciones
+                en el ámbito de la salud y la tecnología.
+            </p>
+
+        </div>
+
+
+        <div class="row g-4 align-items-stretch">
+
+            <!-- Mensaje principal -->
+
+            <div class="col-lg-7">
+
+                <div class="h-100 p-4 p-lg-5 rounded-4"
+                     style="background-color: var(--color-primary-light);">
+
+                    <h3 class="h3 fw-bold mb-3">
+                        Construyamos nuevas oportunidades
+                    </h3>
+
+                    <p class="text-secondary lh-lg mb-4">
+                        Si buscas un Tecnólogo Médico en Imagenología
+                        o deseas conversar sobre proyectos que
+                        integren salud, diagnóstico por imágenes
+                        y tecnología, estaré encantado de establecer
+                        contacto.
+                    </p>
+
+                    <a href="https://mail.google.com/mail/?view=cm&fs=1&to=tm.maxureta@gmail.com"
+   target="_blank"
+   rel="noopener noreferrer"
+   class="btn btn-primary px-4 py-3"
+   style="background-color: var(--color-primary);
+          border-color: var(--color-primary);">
+
+    Enviar correo
+    <i class="bi bi-envelope ms-2"></i>
+
+</a>
+
+                </div>
+
+            </div>
+
+
+            <!-- Datos de contacto -->
+
+            <div class="col-lg-5">
+
+                <div class="h-100 p-4 rounded-4 border">
+
+                    <h3 class="h5 fw-bold mb-4">
+                        Información de contacto
+                    </h3>
+
+                    <div class="mb-4">
+
+                        <p class="small text-secondary mb-1">
+                            CORREO ELECTRÓNICO
+                        </p>
+
+                        <a href="mailto:tm.maxureta@gmail.com"
+                           class="fw-semibold text-decoration-none"
+                           style="color: var(--color-primary);">
+
+                            tm.maxureta@gmail.com
+
+                        </a>
+
+                    </div>
+
+                    <hr>
+
+                    
+<p class="small text-secondary mb-3">
+    Encuéntrame también en redes sociales:
+</p>
+
+<div class="d-flex align-items-center gap-4">
+
+    <!-- LinkedIn: enlace activo -->
+
+    <a href="https://www.linkedin.com/in/max-ureta-munoz/"
+       target="_blank"
+       rel="noopener noreferrer"
+       aria-label="LinkedIn"
+       title="Visitar perfil de LinkedIn"
+       class="text-decoration-none">
+
+        <i class="bi bi-linkedin"
+           style="font-size: 2rem; color: #0A66C2;">
+        </i>
+
+    </a>
+
+
+    <!-- Instagram: sin enlace por ahora -->
+
+    <span title="Instagram"
+          aria-label="Instagram">
+
+        <i class="bi bi-instagram"
+           style="font-size: 2rem; color: #C13584;">
+        </i>
+
+    </span>
+
+
+    <!-- Facebook: sin enlace por ahora -->
+
+    <span title="Facebook"
+          aria-label="Facebook">
+
+        <i class="bi bi-facebook"
+           style="font-size: 2rem; color: #1877F2;">
+        </i>
+
+    </span>
+
+</div>
+
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+{% endblock %}
